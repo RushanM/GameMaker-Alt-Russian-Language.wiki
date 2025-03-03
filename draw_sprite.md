@@ -1,5 +1,3 @@
-# draw_sprite
-
 *[Оригинальная статья.](https://manual.gamemaker.io/beta/en/index.htm#t=GameMaker_Language%2FGML_Reference%2FDrawing%2FSprites_And_Tiles%2Fdraw_sprite.htm)*
 
 ---
