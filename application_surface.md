@@ -1,5 +1,3 @@
-# application_surface
-
 [*Оригинальная статья.*](https://manual.gamemaker.io/beta/en/index.htm?#t=GameMaker_Language%2FGML_Reference%2FDrawing%2FSurfaces%2Fapplication_surface.htm)
 
 ---
